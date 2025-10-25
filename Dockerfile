@@ -18,6 +18,9 @@ RUN uv venv
 # Install dependencies using uv
 RUN uv pip install -e .
 
+# Command to run the application
+# CMD ["python", "-m", "sampling.server"]
+
 
 # Expose the port the app runs on
 EXPOSE 8080
