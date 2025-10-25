@@ -1,0 +1,26 @@
+[project]
+name = "sampling-elicitation"
+version = "0.1.0"
+description = "A sampling elicitation service using MCP"
+authors = [
+    {name = "Shrujan Mistry"}
+]
+requires-python = ">=3.12"
+readme = "README.md"
+license = {text = "MIT"}
+
+dependencies = [
+    "pydantic>=2.0.0",
+    "mcp>=1.17.0"
+]
+
+[project.scripts]
+sampling-elicitation="sampling.server:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/sampling"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
